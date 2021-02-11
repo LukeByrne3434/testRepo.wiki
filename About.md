@@ -1,0 +1,3 @@
+This project is based upon the idea of a one for all financial tracking website/app. We aim to provide an accurate and up to date database of stocks, forex and cryptocurrencies. The initial project will consist of tracking alone but potentially aim to reach a level where users can purchase stocks/forex/cryptocurrency through our platform.
+
+The project was realised as part of our module "Professional IT practises" during our bachelors degree in Galway Mayo Institute of Technology. We aim to incorporate a front end using React with the backend consisting of Java alongside the Spring Boot framework. We felt that advancing our OOP knowledge through using Java would be 
